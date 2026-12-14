@@ -523,8 +523,8 @@ function cvPage(lang) {
     langs: { en: "Languages", fr: "Langues" },
   };
   const profile = {
-    en: "Engineer in Data Science and AI (ENSAM Rabat, June 2026). I work on interpretable machine learning, multi-agent reinforcement learning and multi-sensor learning, implement models from their equations, and report results honestly, including negative ones.",
-    fr: "Ingénieur en Data Science et IA (ENSAM Rabat, juin 2026). Je travaille sur l'apprentissage automatique interprétable, l'apprentissage par renforcement multi-agent et l'apprentissage multi-capteurs, j'implémente les modèles à partir de leurs équations et je rapporte les résultats honnêtement, y compris les négatifs.",
+    en: "Engineer in Data Science and AI (ENSAM Rabat, June 2026). I work on interpretable machine learning, reinforcement learning and multi-sensor learning, and report results honestly, including negative ones.",
+    fr: "Ingénieur en Data Science et IA (ENSAM Rabat, juin 2026). Je travaille sur l'apprentissage automatique interprétable, l'apprentissage par renforcement et l'apprentissage multi-capteurs, et je rapporte les résultats honnêtement, y compris les négatifs.",
   };
   const skills = C.skills
     .map((s) => `<li><strong>${esc(tr(s.label, lang))}.</strong> ${esc(tr(s.text, lang))}</li>`)

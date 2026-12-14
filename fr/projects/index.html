@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projets | Brice Zemba</title>
-<meta name="description" content="Projets de recherche et code open source : apprentissage par renforcement pour O-RAN, agents à graphes de neurones, GPT depuis zéro, interprétabilité et télédétection.">
+<meta name="description" content="Projets de recherche et code open source : apprentissage par renforcement pour O-RAN, un modèle de type GPT, interprétabilité et télédétection.">
 <link rel="canonical" href="https://bricezemba.github.io/fr/projects/">
 <link rel="alternate" hreflang="fr" href="https://bricezemba.github.io/fr/projects/">
 <link rel="alternate" hreflang="en" href="https://bricezemba.github.io/projects/">
@@ -12,7 +12,7 @@
 <link rel="alternate" type="application/rss+xml" title="Brice Zemba" href="/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Projets | Brice Zemba">
-<meta property="og:description" content="Projets de recherche et code open source : apprentissage par renforcement pour O-RAN, agents à graphes de neurones, GPT depuis zéro, interprétabilité et télédétection.">
+<meta property="og:description" content="Projets de recherche et code open source : apprentissage par renforcement pour O-RAN, un modèle de type GPT, interprétabilité et télédétection.">
 <meta property="og:url" content="https://bricezemba.github.io/fr/projects/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -43,8 +43,7 @@
   <div class="filters" role="group" aria-label="Filtrer les projets par thème" hidden>
     <button type="button" data-filter="all" aria-pressed="true">Tous</button>
     <button type="button" data-filter="trust" aria-pressed="false">ML interprétable et fiable</button>
-    <button type="button" data-filter="rl" aria-pressed="false">RL et systèmes multi-agents</button>
-    <button type="button" data-filter="gnn" aria-pressed="false">Réseaux de neurones sur graphes</button>
+    <button type="button" data-filter="rl" aria-pressed="false">Apprentissage par renforcement</button>
     <button type="button" data-filter="seq" aria-pressed="false">Modèles de séquences et LLM</button>
     <button type="button" data-filter="rs" aria-pressed="false">Télédétection multi-capteurs</button>
   </div>
@@ -60,35 +59,28 @@
   <article class="card" id="oran-rl" data-themes="rl">
   <ul class="chips"><li>Apprentissage par renforcement</li><li>Réseaux sans fil</li></ul>
   <h3>Allocation de ressources économe en énergie pour O-RAN par apprentissage par renforcement</h3>
-  <p>Un environnement Gym sur mesure et un agent PPO écrit depuis zéro pour un problème de contrôle sous contraintes (état de dimension 15, 9 actions continues), avec un canal AR(1), un trafic markovien et une hiérarchie de contraintes où la sécurité passe d&#39;abord. Il atteint +32,6 % de QoS et 43,1 % d&#39;énergie en moins par rapport à une référence statique.</p>
+  <p>Un environnement Gym sur mesure (état de dimension 15, 9 actions continues, canal AR(1) et trafic markovien) avec un agent PPO de Stable-Baselines3 qui arbitre entre énergie et qualité de service. En simulation, il obtient un score de qualité de service supérieur de 32,6 % et consomme 43,1 % d&#39;énergie en moins qu&#39;une allocation statique. Une pénalité dans la récompense ne garantit pas le seuil de service : des contraintes explicites sont la suite.</p>
   <p class="links"><a href="https://github.com/BriceZemba/Energy-Aware-Resource-Allocation-for-O-RAN-using-Reinforcement-Learning" target="_blank" rel="noopener noreferrer">Code</a><span aria-hidden="true"> · </span><a href="https://github.com/BriceZemba/Energy-Aware-Resource-Allocation-for-O-RAN-using-Reinforcement-Learning/blob/main/Technical_Report.pdf" target="_blank" rel="noopener noreferrer">Rapport technique</a></p>
   <p class="meta">2025</p>
 </article>
-  <article class="card" id="gnn-agents" data-themes="rl gnn">
-  <ul class="chips"><li>Systèmes multi-agents</li><li>Réseaux de neurones sur graphes</li></ul>
-  <h3>Coordination multi-agents décentralisée par réseaux de neurones sur graphes</h3>
-  <p>Des agents qui se coordonnent à partir d&#39;observations locales de voisinage uniquement, sans contrôleur central. L&#39;apprentissage par curriculum améliore l&#39;efficacité d&#39;échantillonnage de 40 %.</p>
-  <p class="links"><a href="https://github.com/BriceZemba/trustworthy-ran-orchestration" target="_blank" rel="noopener noreferrer">Code</a></p>
-  <p class="meta">2025</p>
-</article>
   <article class="card" id="gpt-scratch" data-themes="seq">
-  <ul class="chips"><li>LLM</li><li>Génération augmentée par récupération</li></ul>
-  <h3>Un GPT depuis les premiers principes, avec RAG sur graphe de connaissances</h3>
-  <p>Attention, encodage positionnel et génération autorégressive implémentés à partir des équations et entraînés sur 40 M de tokens, couplés à un graphe de connaissances Neo4j (plus de 200 nœuds, relations typées) pour la génération augmentée par récupération, avec 80 % de précision top-3.</p>
+  <ul class="chips"><li>LLM</li><li>Modèles de séquences</li></ul>
+  <h3>Un modèle de type GPT, composant par composant</h3>
+  <p>Attention causale multi-têtes, encodage positionnel, normalisation, blocs Transformer et génération de texte écrits en PyTorch, en suivant la démarche de S. Raschka. Après un essai d&#39;entraînement sur un texte court, j&#39;ai chargé les poids GPT-2 (124 millions de paramètres) dans ma propre implémentation.</p>
   <p class="links"><a href="https://github.com/BriceZemba/llm-from-scratch" target="_blank" rel="noopener noreferrer">Code</a><span aria-hidden="true"> · </span><a href="https://hal.science/view/index/docid/5481094" target="_blank" rel="noopener noreferrer">Préprint</a><span aria-hidden="true"> · </span><a href="https://medium.com/@bricezemba336/beyond-the-api-implementing-a-gpt-architecture-from-first-principles-e6079962e08d" target="_blank" rel="noopener noreferrer">Article</a></p>
   <p class="meta">2025</p>
 </article>
   <article class="card" id="deepred-shap" data-themes="trust">
   <ul class="chips"><li>Interprétabilité</li></ul>
   <h3>Extraction de règles symboliques avec DeepRED et SHAP</h3>
-  <p>Extrait des règles symboliques lisibles à partir de réseaux de neurones entraînés et les associe à des attributions de Shapley (fidélité de 92 %), puis mesure de combien les explications varient sous perturbation des entrées.</p>
+  <p>Extraction de règles lisibles inspirée de DeepRED à partir d&#39;un réseau de neurones, comparée aux attributions SHAP, sur des données synthétiques de type NSL-KDD : 36 règles, en accord avec le réseau sur 95,5 % des exemples qu&#39;elles couvrent.</p>
   <p class="links"><a href="https://github.com/BriceZemba/interpretable-deep-models" target="_blank" rel="noopener noreferrer">Code</a><span aria-hidden="true"> · </span><a href="https://hal.science/view/index/docid/5495532" target="_blank" rel="noopener noreferrer">Préprint</a></p>
   <p class="meta">2025 à 2026</p>
 </article>
   <article class="card" id="attack-chains" data-themes="seq">
   <ul class="chips"><li>Cybersécurité</li><li>Modèles de séquences</li></ul>
   <h3>Anticiper les cyberattaques avec un Transformer</h3>
-  <p>Un Transformer qui prédit l&#39;action suivante la plus probable sur un graphe MITRE ATT&amp;CK structuré (14 catégories, plus de 200 actions) sous contraintes de précédence.</p>
+  <p>Un Transformer qui prédit la technique suivante d&#39;une chaîne MITRE ATT&amp;CK, entraîné sur des séquences STIX enrichies de séquences synthétiques qui suivent l&#39;ordre des phases d&#39;attaque.</p>
   <p class="links"><a href="https://hal.science/view/index/docid/5485705" target="_blank" rel="noopener noreferrer">Préprint</a><span aria-hidden="true"> · </span><a href="https://medium.com/@bricezemba336/pr%C3%A9dire-la-prochaine-attaque-le-transformer-au-service-de-la-cyber-threat-intelligence-74169aa2ddd7" target="_blank" rel="noopener noreferrer">Article</a></p>
   <p class="meta">2025 à 2026</p>
 </article>
@@ -106,7 +98,7 @@
   <div class="wrap foot">
     <span>&copy; 2026 Wendemi Brice Roméo Zemba</span>
     <span>Site statique, sans suivi, sans cookies.</span>
-    <span>Dernière mise à jour 2026-09-21 · <a href="/feed.xml">Flux RSS</a></span>
+    <span>Dernière mise à jour 2026-12-14 · <a href="/feed.xml">Flux RSS</a></span>
   </div>
 </footer>
 <dialog id="palette" aria-label="Palette de commandes" data-none="Aucun résultat">
@@ -116,7 +108,7 @@
     <p class="pal-hint">Haut et bas pour naviguer, Entrée pour ouvrir, Échap pour fermer</p>
   </div>
 </dialog>
-<script type="application/json" id="palette-data">[{"g":"Pages","l":"Accueil","u":"/fr/","k":""},{"g":"Pages","l":"Projets","u":"/fr/projects/","k":""},{"g":"Pages","l":"Écrits","u":"/fr/blog/","k":""},{"g":"Pages","l":"Enseignement","u":"/fr/teaching-talks/","k":""},{"g":"Pages","l":"CV","u":"/fr/cv/","k":"resume curriculum"},{"g":"Sections","l":"Actualités","u":"/fr/#news","k":""},{"g":"Sections","l":"À propos de moi","u":"/fr/#about","k":""},{"g":"Sections","l":"Carte de recherche","u":"/fr/#map","k":""},{"g":"Sections","l":"Formation","u":"/fr/#education","k":""},{"g":"Sections","l":"Expérience","u":"/fr/#experience","k":""},{"g":"Sections","l":"Projets sélectionnés","u":"/fr/#work","k":""},{"g":"Sections","l":"Résultats négatifs","u":"/fr/#negatives","k":""},{"g":"Sections","l":"Distinctions et certifications","u":"/fr/#awards","k":""},{"g":"Sections","l":"Derniers écrits","u":"/fr/#posts","k":""},{"g":"Projets","l":"Détection précoce de la fusariose du maïs par séries temporelles satellitaires","u":"/fr/projects/#thesis-fusarium","k":"Mémoire fusariose Télédétection Évaluation"},{"g":"Projets","l":"Allocation de ressources économe en énergie pour O-RAN par apprentissage par renforcement","u":"/fr/projects/#oran-rl","k":"RL pour O-RAN Apprentissage par renforcement Réseaux sans fil"},{"g":"Projets","l":"Coordination multi-agents décentralisée par réseaux de neurones sur graphes","u":"/fr/projects/#gnn-agents","k":"Agents GNN Systèmes multi-agents Réseaux de neurones sur graphes"},{"g":"Projets","l":"Un GPT depuis les premiers principes, avec RAG sur graphe de connaissances","u":"/fr/projects/#gpt-scratch","k":"GPT depuis zéro LLM Génération augmentée par récupération"},{"g":"Projets","l":"Extraction de règles symboliques avec DeepRED et SHAP","u":"/fr/projects/#deepred-shap","k":"DeepRED + SHAP Interprétabilité"},{"g":"Projets","l":"Anticiper les cyberattaques avec un Transformer","u":"/fr/projects/#attack-chains","k":"Transformer ATT&CK Cybersécurité Modèles de séquences"},{"g":"Projets","l":"Red-teaming de LLM en langues africaines (défi Zindi Trust and Safety)","u":"/fr/projects/#zindi-redteam","k":"Red-teaming de LLM Sûreté de l'IA Red-teaming"},{"g":"Liens","l":"GitHub","u":"https://github.com/BriceZemba","k":"code repositories","x":1},{"g":"Liens","l":"LinkedIn","u":"https://linkedin.com/in/wendemi-brice-romeo-zemba/","k":"","x":1},{"g":"Liens","l":"Google Scholar","u":"https://scholar.google.com/citations?user=OHpJOGkAAAAJ&hl=en","k":"publications citations","x":1},{"g":"Liens","l":"Medium","u":"https://medium.com/@bricezemba336","k":"articles blog","x":1},{"g":"Liens","l":"Courriel","u":"mailto:bricezemba336@gmail.com","k":"contact mail"},{"g":"Actions","l":"Basculer le mode sombre","a":"theme","k":"dark light theme mode sombre clair"},{"g":"Actions","l":"Lire en anglais","u":"/projects/","k":"language langue francais english"}]</script>
+<script type="application/json" id="palette-data">[{"g":"Pages","l":"Accueil","u":"/fr/","k":""},{"g":"Pages","l":"Projets","u":"/fr/projects/","k":""},{"g":"Pages","l":"Écrits","u":"/fr/blog/","k":""},{"g":"Pages","l":"Enseignement","u":"/fr/teaching-talks/","k":""},{"g":"Pages","l":"CV","u":"/fr/cv/","k":"resume curriculum"},{"g":"Sections","l":"Actualités","u":"/fr/#news","k":""},{"g":"Sections","l":"À propos de moi","u":"/fr/#about","k":""},{"g":"Sections","l":"Carte de recherche","u":"/fr/#map","k":""},{"g":"Sections","l":"Formation","u":"/fr/#education","k":""},{"g":"Sections","l":"Expérience","u":"/fr/#experience","k":""},{"g":"Sections","l":"Projets sélectionnés","u":"/fr/#work","k":""},{"g":"Sections","l":"Résultats négatifs","u":"/fr/#negatives","k":""},{"g":"Sections","l":"Distinctions et certifications","u":"/fr/#awards","k":""},{"g":"Sections","l":"Derniers écrits","u":"/fr/#posts","k":""},{"g":"Projets","l":"Détection précoce de la fusariose du maïs par séries temporelles satellitaires","u":"/fr/projects/#thesis-fusarium","k":"Mémoire fusariose Télédétection Évaluation"},{"g":"Projets","l":"Allocation de ressources économe en énergie pour O-RAN par apprentissage par renforcement","u":"/fr/projects/#oran-rl","k":"RL pour O-RAN Apprentissage par renforcement Réseaux sans fil"},{"g":"Projets","l":"Un modèle de type GPT, composant par composant","u":"/fr/projects/#gpt-scratch","k":"Modèle GPT LLM Modèles de séquences"},{"g":"Projets","l":"Extraction de règles symboliques avec DeepRED et SHAP","u":"/fr/projects/#deepred-shap","k":"DeepRED + SHAP Interprétabilité"},{"g":"Projets","l":"Anticiper les cyberattaques avec un Transformer","u":"/fr/projects/#attack-chains","k":"Transformer ATT&CK Cybersécurité Modèles de séquences"},{"g":"Projets","l":"Red-teaming de LLM en langues africaines (défi Zindi Trust and Safety)","u":"/fr/projects/#zindi-redteam","k":"Red-teaming de LLM Sûreté de l'IA Red-teaming"},{"g":"Liens","l":"GitHub","u":"https://github.com/BriceZemba","k":"code repositories","x":1},{"g":"Liens","l":"LinkedIn","u":"https://linkedin.com/in/wendemi-brice-romeo-zemba/","k":"","x":1},{"g":"Liens","l":"Google Scholar","u":"https://scholar.google.com/citations?user=OHpJOGkAAAAJ&hl=en","k":"publications citations","x":1},{"g":"Liens","l":"Medium","u":"https://medium.com/@bricezemba336","k":"articles blog","x":1},{"g":"Liens","l":"Courriel","u":"mailto:bricezemba336@gmail.com","k":"contact mail"},{"g":"Actions","l":"Basculer le mode sombre","a":"theme","k":"dark light theme mode sombre clair"},{"g":"Actions","l":"Lire en anglais","u":"/projects/","k":"language langue francais english"}]</script>
 <script src="/assets/main.js" defer></script>
 </body>
 </html>

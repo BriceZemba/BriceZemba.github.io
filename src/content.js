@@ -65,19 +65,19 @@ const ui = {
 const meta = {
   home: {
     title: {
-      en: "Wendemi Brice Roméo Zemba | Machine learning, interpretability, multi-agent RL",
-      fr: "Wendemi Brice Roméo Zemba | Apprentissage automatique, interprétabilité, RL multi-agent",
+      en: "Wendemi Brice Roméo Zemba | Machine learning, interpretability, reinforcement learning",
+      fr: "Wendemi Brice Roméo Zemba | Apprentissage automatique, interprétabilité, apprentissage par renforcement",
     },
     desc: {
-      en: "Engineer in Data Science and AI based in Rabat. Interpretable machine learning, multi-agent reinforcement learning, and learning from multi-sensor data.",
-      fr: "Ingénieur en Data Science et IA basé à Rabat. Apprentissage automatique interprétable, apprentissage par renforcement multi-agent et données multi-capteurs.",
+      en: "Engineer in Data Science and AI based in Rabat. Interpretable machine learning, reinforcement learning, and learning from multi-sensor data.",
+      fr: "Ingénieur en Data Science et IA basé à Rabat. Apprentissage automatique interprétable, apprentissage par renforcement et données multi-capteurs.",
     },
   },
   projects: {
     title: { en: "Work | Brice Zemba", fr: "Projets | Brice Zemba" },
     desc: {
-      en: "Research projects and open-source code: reinforcement learning for O-RAN, graph neural network agents, a GPT from scratch, interpretability, and remote sensing.",
-      fr: "Projets de recherche et code open source : apprentissage par renforcement pour O-RAN, agents à graphes de neurones, GPT depuis zéro, interprétabilité et télédétection.",
+      en: "Research projects and open-source code: reinforcement learning for O-RAN, a GPT-style model, interpretability, and remote sensing.",
+      fr: "Projets de recherche et code open source : apprentissage par renforcement pour O-RAN, un modèle de type GPT, interprétabilité et télédétection.",
     },
   },
   blog: {
@@ -109,8 +109,8 @@ const hero = {
     fr: "Ingénieur en Data Science et IA · Rabat, Maroc",
   },
   tagline: {
-    en: "I study when a machine learning model can be trusted: interpretable models, multi-agent reinforcement learning, and learning from multi-sensor data.",
-    fr: "J'étudie dans quelles conditions on peut faire confiance à un modèle d'apprentissage : modèles interprétables, apprentissage par renforcement multi-agent et apprentissage à partir de données multi-capteurs.",
+    en: "I study when a machine learning model can be trusted: interpretable models, reinforcement learning, and learning from multi-sensor data.",
+    fr: "J'étudie dans quelles conditions on peut faire confiance à un modèle d'apprentissage : modèles interprétables, apprentissage par renforcement et apprentissage à partir de données multi-capteurs.",
   },
 };
 
@@ -137,8 +137,8 @@ const news = [
   },
   {
     date: "2026-01",
-    en: "Published three articles on Medium: a GPT built from first principles, a Transformer for cyber threat intelligence, and a guide to cutting cloud costs with machine learning.",
-    fr: "Publication de trois articles sur Medium : un GPT construit depuis les premiers principes, un Transformer pour la cyber threat intelligence et un guide pour réduire les coûts cloud par le machine learning.",
+    en: "Published three articles on Medium: a GPT architecture, a Transformer for cyber threat intelligence, and a guide to cutting cloud costs with machine learning.",
+    fr: "Publication de trois articles sur Medium : une architecture GPT, un Transformer pour la cyber threat intelligence et un guide pour réduire les coûts cloud par le machine learning.",
   },
 ];
 
@@ -149,8 +149,8 @@ const about = {
       fr: "J'ai obtenu en juin 2026 un diplôme d'ingénieur (équivalent au master) en Data Science et Intelligence Artificielle à l'ENSAM Rabat, après une licence en Mathématiques Appliquées à Tétouan. Je suis burkinabè et je vis à Rabat, au Maroc.",
     },
     {
-      en: "My research asks when a model's behaviour, and its explanations, can be trusted. That led me to symbolic rule extraction and explanation stability (DeepRED with SHAP), to decentralised multi-agent systems where graph neural network agents coordinate from local observations, and to sequence models that I implement from their equations, including a GPT trained from scratch and a Transformer that anticipates MITRE ATT&CK attack chains.",
-      fr: "Ma recherche pose une question : quand peut-on faire confiance au comportement d'un modèle, et à ses explications ? Elle m'a conduit à l'extraction de règles symboliques et à la stabilité des explications (DeepRED avec SHAP), aux systèmes multi-agents décentralisés où des agents à graphes de neurones se coordonnent à partir d'observations locales, et aux modèles de séquences que j'implémente à partir de leurs équations, dont un GPT entraîné depuis zéro et un Transformer qui anticipe des chaînes d'attaques MITRE ATT&CK.",
+      en: "My research asks when a model's behaviour, and its explanations, can be trusted. That led me to symbolic rule extraction (DeepRED with SHAP), to reinforcement learning for resource allocation, and to sequence models: a GPT-style model built component by component and a Transformer that anticipates MITRE ATT&CK attack chains.",
+      fr: "Ma recherche pose une question : quand peut-on faire confiance au comportement d'un modèle, et à ses explications ? Elle m'a conduit à l'extraction de règles symboliques (DeepRED avec SHAP), à l'apprentissage par renforcement pour l'allocation de ressources et aux modèles de séquences : un modèle de type GPT construit composant par composant et un Transformer qui anticipe des chaînes d'attaques MITRE ATT&CK.",
     },
     {
       en: "My thesis, a research internship at the Analytics Lab of UM6P Rabat under Dr. Hamd Ait Abdelali, studies early detection of Fusarium in maize from Sentinel-1 radar, Sentinel-2 optical and weather data. Its most useful result is a negative one: a control run on the pre-sowing period, with no maize in the ground, still separated infected from healthy plots, which revealed a spatial confounder. I report it that way.",
@@ -163,8 +163,7 @@ const about = {
   ],
   interests: [
     { en: "Interpretable machine learning", fr: "Apprentissage automatique interprétable" },
-    { en: "Multi-agent reinforcement learning", fr: "Apprentissage par renforcement multi-agent" },
-    { en: "Graph neural networks", fr: "Réseaux de neurones sur graphes" },
+    { en: "Reinforcement learning", fr: "Apprentissage par renforcement" },
     { en: "Sequence models and LLMs", fr: "Modèles de séquences et LLM" },
     { en: "Multi-sensor remote sensing", fr: "Télédétection multi-capteurs" },
   ],
@@ -179,8 +178,8 @@ const education = [
     },
     org: { en: "ENSAM, Mohammed V University, Rabat, Morocco", fr: "ENSAM, Université Mohammed V, Rabat, Maroc" },
     body: {
-      en: "Equivalent to an MSc. Weighted average 15.565/20. Coursework: numerical analysis (MATLAB), optimisation, machine learning and deep learning, probability and statistics, graph theory.",
-      fr: "Équivalent d'un master. Moyenne pondérée 15,565/20. Cours : analyse numérique (MATLAB), optimisation, apprentissage automatique et profond, probabilités et statistiques, théorie des graphes.",
+      en: "Equivalent to an MSc. Top of the graduating class, weighted average 15.565/20. Coursework: numerical analysis (MATLAB), optimisation, machine learning and deep learning, probability and statistics, graph theory.",
+      fr: "Équivalent d'un master. Major de promotion, moyenne pondérée 15,565/20. Cours : analyse numérique (MATLAB), optimisation, apprentissage automatique et profond, probabilités et statistiques, théorie des graphes.",
     },
   },
   {
@@ -196,13 +195,13 @@ const education = [
 
 const experience = [
   {
-    when: { en: "Mar 2026 to present", fr: "Mars 2026 à aujourd'hui" },
+    when: { en: "Mar to Sep 2026", fr: "Mars à sept. 2026" },
     title: { en: "Research Intern (MSc thesis)", fr: "Stagiaire de recherche (mémoire)" },
     org: { en: "Analytics Lab, UM6P, Rabat", fr: "Analytics Lab, UM6P, Rabat" },
     bullets: [
       {
-        en: "Early detection of Fusarium in maize from Sentinel-1 radar, Sentinel-2 optical time series and ERA5-Land weather data, at a pilot site in the Gharb region (2024 season). Supervised by Dr. Hamd Ait Abdelali.",
-        fr: "Détection précoce de la fusariose du maïs à partir de séries temporelles radar Sentinel-1, optiques Sentinel-2 et de données météo ERA5-Land, sur un site pilote du Gharb (campagne 2024). Encadré par le Dr. Hamd Ait Abdelali.",
+        en: "Early detection of Fusarium in maize from Sentinel-1 radar, Sentinel-2 optical time series and ERA5-Land weather data, at a pilot site in the Gharb region (2024 season). Supervisors: Dr. Hamd Ait Abdelali and Dr. Yahya Zennayi (UM6P), Prof. Safaa Dafrallah (ENSAM).",
+        fr: "Détection précoce de la fusariose du maïs à partir de séries temporelles radar Sentinel-1, optiques Sentinel-2 et de données météo ERA5-Land, sur un site pilote du Gharb (campagne 2024). Encadrants : Dr. Hamd Ait Abdelali et Dr. Yahya Zennayi (UM6P), Pr. Safaa Dafrallah (ENSAM).",
       },
       {
         en: "Digitised and validated 18 plots against their declared areas (18,214 pixels), then compared Random Forest, MiniROCKET and a frozen Presto encoder under one plot-level validation protocol.",
@@ -264,8 +263,8 @@ const projects = [
       fr: "Allocation de ressources économe en énergie pour O-RAN par apprentissage par renforcement",
     },
     desc: {
-      en: "A custom Gym environment and a PPO agent written from scratch for a constrained control problem (15-dimensional state, 9 continuous actions), with AR(1) channel and Markov traffic dynamics and an explicit safety-first constraint hierarchy. It reaches +32.6% QoS and 43.1% lower energy use than a static baseline.",
-      fr: "Un environnement Gym sur mesure et un agent PPO écrit depuis zéro pour un problème de contrôle sous contraintes (état de dimension 15, 9 actions continues), avec un canal AR(1), un trafic markovien et une hiérarchie de contraintes où la sécurité passe d'abord. Il atteint +32,6 % de QoS et 43,1 % d'énergie en moins par rapport à une référence statique.",
+      en: "A custom Gym environment (15-dimensional state, 9 continuous actions, AR(1) channel and Markov traffic) with a PPO agent from Stable-Baselines3 that trades energy against quality of service. In simulation it reaches a 32.6% higher QoS score and 43.1% lower energy use than a static allocation. A reward penalty does not guarantee the service threshold, so explicit constraints are the next step.",
+      fr: "Un environnement Gym sur mesure (état de dimension 15, 9 actions continues, canal AR(1) et trafic markovien) avec un agent PPO de Stable-Baselines3 qui arbitre entre énergie et qualité de service. En simulation, il obtient un score de qualité de service supérieur de 32,6 % et consomme 43,1 % d'énergie en moins qu'une allocation statique. Une pénalité dans la récompense ne garantit pas le seuil de service : des contraintes explicites sont la suite.",
     },
     links: [
       { label: { en: "Code", fr: "Code" }, url: "https://github.com/BriceZemba/Energy-Aware-Resource-Allocation-for-O-RAN-using-Reinforcement-Learning" },
@@ -273,32 +272,17 @@ const projects = [
     ],
   },
   {
-    id: "gnn-agents",
-    featured: false,
-    date: "2025",
-    tags: [{ en: "Multi-agent systems", fr: "Systèmes multi-agents" }, { en: "Graph neural networks", fr: "Réseaux de neurones sur graphes" }],
-    title: {
-      en: "Decentralised multi-agent coordination with graph neural networks",
-      fr: "Coordination multi-agents décentralisée par réseaux de neurones sur graphes",
-    },
-    desc: {
-      en: "Agents that coordinate from local neighbourhood observations only, with no central controller. Curriculum learning improves sample efficiency by 40%.",
-      fr: "Des agents qui se coordonnent à partir d'observations locales de voisinage uniquement, sans contrôleur central. L'apprentissage par curriculum améliore l'efficacité d'échantillonnage de 40 %.",
-    },
-    links: [{ label: { en: "Code", fr: "Code" }, url: "https://github.com/BriceZemba/trustworthy-ran-orchestration" }],
-  },
-  {
     id: "gpt-scratch",
     featured: true,
     date: "2025",
-    tags: [{ en: "LLMs", fr: "LLM" }, { en: "Retrieval-augmented generation", fr: "Génération augmentée par récupération" }],
+    tags: [{ en: "LLMs", fr: "LLM" }, { en: "Sequence models", fr: "Modèles de séquences" }],
     title: {
-      en: "A GPT from first principles, with knowledge-graph RAG",
-      fr: "Un GPT depuis les premiers principes, avec RAG sur graphe de connaissances",
+      en: "A GPT-style model, component by component",
+      fr: "Un modèle de type GPT, composant par composant",
     },
     desc: {
-      en: "Attention, positional encoding and autoregressive generation implemented from the equations and trained on 40M tokens, coupled to a Neo4j knowledge graph (200+ nodes, typed relations) for retrieval-augmented generation, reaching 80% top-3 precision.",
-      fr: "Attention, encodage positionnel et génération autorégressive implémentés à partir des équations et entraînés sur 40 M de tokens, couplés à un graphe de connaissances Neo4j (plus de 200 nœuds, relations typées) pour la génération augmentée par récupération, avec 80 % de précision top-3.",
+      en: "Causal multi-head attention, positional embeddings, layer normalisation, Transformer blocks and text generation written in PyTorch, following S. Raschka's approach. After a small training experiment on a short text, I loaded GPT-2 weights (124 million parameters) into my own implementation.",
+      fr: "Attention causale multi-têtes, encodage positionnel, normalisation, blocs Transformer et génération de texte écrits en PyTorch, en suivant la démarche de S. Raschka. Après un essai d'entraînement sur un texte court, j'ai chargé les poids GPT-2 (124 millions de paramètres) dans ma propre implémentation.",
     },
     links: [
       { label: { en: "Code", fr: "Code" }, url: "https://github.com/BriceZemba/llm-from-scratch" },
@@ -317,8 +301,8 @@ const projects = [
       fr: "Extraction de règles symboliques avec DeepRED et SHAP",
     },
     desc: {
-      en: "Extracts human-readable symbolic rules from trained neural networks and pairs them with Shapley attributions (92% fidelity), then measures how much the explanations shift under input perturbation.",
-      fr: "Extrait des règles symboliques lisibles à partir de réseaux de neurones entraînés et les associe à des attributions de Shapley (fidélité de 92 %), puis mesure de combien les explications varient sous perturbation des entrées.",
+      en: "DeepRED-inspired extraction of readable rules from a neural network, compared with SHAP attributions, on synthetic NSL-KDD-style data: 36 rules agree with the network on 95.5% of the examples they cover.",
+      fr: "Extraction de règles lisibles inspirée de DeepRED à partir d'un réseau de neurones, comparée aux attributions SHAP, sur des données synthétiques de type NSL-KDD : 36 règles, en accord avec le réseau sur 95,5 % des exemples qu'elles couvrent.",
     },
     links: [
       { label: { en: "Code", fr: "Code" }, url: "https://github.com/BriceZemba/interpretable-deep-models" },
@@ -335,8 +319,8 @@ const projects = [
       fr: "Anticiper les cyberattaques avec un Transformer",
     },
     desc: {
-      en: "A Transformer that predicts the most likely next action on a structured MITRE ATT&CK graph (14 categories, 200+ actions) under precedence constraints.",
-      fr: "Un Transformer qui prédit l'action suivante la plus probable sur un graphe MITRE ATT&CK structuré (14 catégories, plus de 200 actions) sous contraintes de précédence.",
+      en: "A Transformer that predicts the next technique in a MITRE ATT&CK chain, trained on STIX sequences augmented with synthetic sequences that follow the order of attack phases.",
+      fr: "Un Transformer qui prédit la technique suivante d'une chaîne MITRE ATT&CK, entraîné sur des séquences STIX enrichies de séquences synthétiques qui suivent l'ordre des phases d'attaque.",
     },
     links: [
       { label: { en: "Preprint", fr: "Préprint" }, url: "https://hal.science/view/index/docid/5485705" },
@@ -488,8 +472,8 @@ const teaching = {
       items: [
         {
           when: "2026",
-          en: "Articles on Medium that rebuild models from their equations, such as a GPT and a cyber-threat Transformer, with code released alongside. My Medium articles have reached more than 10,000 readers in total.",
-          fr: "Articles sur Medium qui reconstruisent des modèles à partir de leurs équations, comme un GPT et un Transformer pour la cyber threat intelligence, avec le code publié en parallèle. Mes articles Medium ont réuni plus de 10 000 lecteurs au total.",
+          en: "Articles on Medium that explain how models are built, such as a GPT and a cyber-threat Transformer, with code released alongside. My Medium articles have reached more than 10,000 readers in total.",
+          fr: "Articles sur Medium qui expliquent comment des modèles sont construits, comme un GPT et un Transformer pour la cyber threat intelligence, avec le code publié en parallèle. Mes articles Medium ont réuni plus de 10 000 lecteurs au total.",
         },
       ],
     },
@@ -499,7 +483,7 @@ const teaching = {
 const skills = [
   {
     label: { en: "Machine learning", fr: "Apprentissage automatique" },
-    text: { en: "PyTorch (from scratch and applied), Transformers, GNNs, RNN and LSTM, reinforcement learning (PPO, DQN, actor-critic, GAE), scikit-learn, random forests, gradient boosting, SVM.", fr: "PyTorch (depuis zéro et appliqué), Transformers, GNN, RNN et LSTM, apprentissage par renforcement (PPO, DQN, acteur-critique, GAE), scikit-learn, forêts aléatoires, gradient boosting, SVM." },
+    text: { en: "PyTorch, Transformers, RNN and LSTM, reinforcement learning (PPO, DQN, actor-critic, GAE), scikit-learn, random forests, gradient boosting, SVM.", fr: "PyTorch, Transformers, RNN et LSTM, apprentissage par renforcement (PPO, DQN, acteur-critique, GAE), scikit-learn, forêts aléatoires, gradient boosting, SVM." },
   },
   {
     label: { en: "Sequence models and LLMs", fr: "Modèles de séquences et LLM" },
@@ -507,7 +491,7 @@ const skills = [
   },
   {
     label: { en: "Interpretable and responsible AI", fr: "IA interprétable et responsable" },
-    text: { en: "SHAP, DeepRED, explanation fidelity and stability, red-teaming, negative controls.", fr: "SHAP, DeepRED, fidélité et stabilité des explications, red-teaming, contrôles négatifs." },
+    text: { en: "SHAP, DeepRED, explanation fidelity, red-teaming, negative controls.", fr: "SHAP, DeepRED, fidélité des explications, red-teaming, contrôles négatifs." },
   },
   {
     label: { en: "Optimisation", fr: "Optimisation" },
@@ -548,26 +532,17 @@ const themes = [
     x: 118, y: 170,
     short: { en: "Interpretable and trustworthy ML", fr: "ML interprétable et fiable" },
     desc: {
-      en: "When can a model, or its explanation, be trusted? Rule extraction, explanation stability, negative controls, red-teaming.",
-      fr: "Quand peut-on faire confiance à un modèle, ou à son explication ? Extraction de règles, stabilité des explications, contrôles négatifs, red-teaming.",
+      en: "When can a model, or its explanation, be trusted? Rule extraction, adversarial robustness, negative controls, red-teaming.",
+      fr: "Quand peut-on faire confiance à un modèle, ou à son explication ? Extraction de règles, robustesse adversariale, contrôles négatifs, red-teaming.",
     },
   },
   {
     key: "rl",
-    x: 262, y: 86,
-    short: { en: "RL and multi-agent systems", fr: "RL et systèmes multi-agents" },
+    x: 360, y: 80,
+    short: { en: "Reinforcement learning", fr: "Apprentissage par renforcement" },
     desc: {
-      en: "Sequential decisions under constraints, from a PPO agent built from scratch to agents that coordinate without a central controller.",
-      fr: "Décisions séquentielles sous contraintes, d'un agent PPO écrit depuis zéro à des agents qui se coordonnent sans contrôleur central.",
-    },
-  },
-  {
-    key: "gnn",
-    x: 470, y: 86,
-    short: { en: "Graph neural networks", fr: "Réseaux de neurones sur graphes" },
-    desc: {
-      en: "Structured local representations: agents that reason over their neighbourhood in a graph.",
-      fr: "Représentations locales structurées : des agents qui raisonnent sur leur voisinage dans un graphe.",
+      en: "Sequential decisions under competing objectives: a PPO agent on a radio network simulator.",
+      fr: "Décisions séquentielles entre objectifs opposés : un agent PPO sur un simulateur de réseau radio.",
     },
   },
   {
@@ -575,8 +550,8 @@ const themes = [
     x: 604, y: 180,
     short: { en: "Sequence models and LLMs", fr: "Modèles de séquences et LLM" },
     desc: {
-      en: "Models implemented from their equations: a GPT with knowledge-graph RAG and a Transformer that anticipates attack chains.",
-      fr: "Des modèles implémentés à partir de leurs équations : un GPT avec RAG sur graphe de connaissances et un Transformer qui anticipe des chaînes d'attaques.",
+      en: "A GPT-style model built component by component and a Transformer that anticipates attack chains.",
+      fr: "Un modèle de type GPT construit composant par composant et un Transformer qui anticipe des chaînes d'attaques.",
     },
   },
   {
@@ -593,8 +568,7 @@ const themes = [
 const projectMeta = {
   "thesis-fusarium": { themes: ["rs", "trust"], short: { en: "Fusarium thesis", fr: "Mémoire fusariose" } },
   "oran-rl": { themes: ["rl"], short: { en: "O-RAN RL", fr: "RL pour O-RAN" } },
-  "gnn-agents": { themes: ["rl", "gnn"], short: { en: "GNN agents", fr: "Agents GNN" } },
-  "gpt-scratch": { themes: ["seq"], short: { en: "GPT from scratch", fr: "GPT depuis zéro" } },
+  "gpt-scratch": { themes: ["seq"], short: { en: "GPT-style model", fr: "Modèle GPT" } },
   "deepred-shap": { themes: ["trust"], short: { en: "DeepRED + SHAP", fr: "DeepRED + SHAP" } },
   "attack-chains": { themes: ["seq"], short: { en: "ATT&CK Transformer", fr: "Transformer ATT&CK" } },
   "zindi-redteam": { themes: ["trust", "seq"], short: { en: "LLM red-teaming", fr: "Red-teaming de LLM" } },
@@ -619,7 +593,6 @@ const stats = [
   { n: 3, label: { en: "preprints on HAL", fr: "préprints sur HAL" } },
   { n: 10000, suffix: "+", label: { en: "readers on Medium", fr: "lecteurs sur Medium" } },
   { n: "projects", label: { en: "research projects", fr: "projets de recherche" } },
-  { n: 40, suffix: "M", label: { en: "tokens, a GPT trained from scratch", fr: "tokens, un GPT entraîné depuis zéro" } },
 ];
 
 const negatives = {
